@@ -14,5 +14,10 @@
  * Click 'Add'.
  * Close the 'Accounts' window.
 
+Basic settings:
 ![Basic Account Setup](img/create_account.png)
+
+Advanced settings:
 ![Advanced settings](img/create_account.png)
+
+Keep in mind that you can't log the same character onto F-Chat from two places at once; you can, however, have one character logged in via Pidgin and a different character logged in through the webclient, or two characters logged in via Pidgin.
