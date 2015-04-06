@@ -15,6 +15,9 @@
  * Close the 'Accounts' window.
  * You can also disable the account through the 'Accounts' menu, when you are ready to disconnect, and enable it again via the menu, as well.
 
+![Basic settings](img/create_account.png)
+![Advanced settings](img/account_advanced.png)
+
 Keep in mind that you can't log the same character onto F-Chat from two places at once; you can, however, have one character logged in via Pidgin and a different character logged in through the webclient, or two characters logged in via Pidgin.
 
 
