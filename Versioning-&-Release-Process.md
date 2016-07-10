@@ -41,6 +41,7 @@ Scheme: major.minor.bugfix
  * Clone https://github.com/fchat-pidgin/version.git
  * Run contrib/update_version.sh, e.g. `./contrib/update_version.sh stable v0.6.0`
    * Provide a short summary about the changes in this release. This will appear in the notification window.
+ * This might take a while until it passed through GitHub's caching
 
 ## 6 Update other channels
  * Update the description of the Pidgin channel
