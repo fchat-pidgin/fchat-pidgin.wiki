@@ -20,6 +20,17 @@ After reading the warning and downloading the files, move flist\_win32\_latest.d
 
 ## Linux
 
+Before you install either the stable or nightly version, you need to install the `json-glib` library
+
+For Debian and Ubuntu systems
+```
+sudo apt-get install libjson-glib-1.0-0
+```
+
+For Fedora systems (as root)
+```
+yum install json-glib
+```
 ### Stable
 
 You can find the latest stable release [here](https://github.com/fcwill/fchat-pidgin/releases/latest). Download flist.so and put it into ~/.purple/plugins/flist.so (e.g. _/home/yourusername/.purple/plugins_). Make sure that your distribution's package for json-glib is installed.
