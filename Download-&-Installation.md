@@ -1,9 +1,10 @@
 # Download & Installation
+
+## Windows
+
 Make sure you have installed a recent version of Pidgin before attempting to install the plugin. Check out <https://pidgin.im/> to get the latest version.
 
 You can either download a stable release of the plugin or use a nightly build at your own risk.
-
-## Windows
 
 ### Stable
 
@@ -18,57 +19,19 @@ __Warning__: Nightly builds are highly experimental. There will be bugs which mi
 After reading the warning and downloading the files, move flist\_win32\_latest.dll into your Pidgin's plugin folder (e.g. _C:\Program Files (x86)\Pidgin\plugins_)  and libjson-glib-1.0.dll into Pidgin's main directory (e.g. _C:\Program Files (x86)\Pidgin_).
 
 
-## Linux
+## Ubuntu Linux - Pre-built packages
 
-Before you install either the stable or nightly version, you need to install the `json-glib` library
+We provide pre-build Ubuntu packages for current releases of Ubuntu.
 
-For Debian and Ubuntu systems
+You can find the exact list of supported versions and their build status on https://launchpad.net/~vobe/+archive/ubuntu/fchat-pidgin
+
+In order to install the plugin on Ubuntu, run the following commands in a terminal
 ```
-sudo apt-get install libjson-glib-1.0-0
+sudo add-apt-repository ppa:vobe/fchat-pidgin
+sudo apt-get update
+sudo apt-get install fchat-pidgin
 ```
 
-For Fedora systems (as root)
-```
-yum install json-glib
-```
-### Stable
+Restart Pidgin if it was already running, and you should be able to add a F-List account.
 
-You can find the latest stable release [here](https://github.com/fcwill/fchat-pidgin/releases/latest). Download flist.so and put it into ~/.purple/plugins/flist.so (e.g. _/home/yourusername/.purple/plugins_). Make sure that your distribution's package for json-glib is installed.
-
-__TODO__ Debian package
-
-### Nightly
-
-You can get the latest binary build [here](http://beam.to/fchat-pidgin). There are two versions, one compiled for Pidgin and one for libpurple only. Most users will want to download the first one [here](http://voraffinity.de/zeug/flist/fchat-pidgin/flist_linux64_latest.so), experienced users can get the latter [here](http://voraffinity.de/zeug/flist/fchat-pidgin/flist_alt_linux64_latest.so).
-
-Download the library and put it into ~/.purple/plugins/flist.so (e.g. _/home/yourusername/.purple/plugins_).
-
-Make sure that your distribution's package for json-glib is installed.
-
-### Building
-
-Prerequisites (on Debian-like systems)
-
-    aptitude install build-essential make pidgin-dev libjson-glib-dev
-
-To build the plugin for Pidgin, run :
-
-    make 
-    
-To build the plugin for other libpurple clients (Finch, Spectrum 2, Minbif, Bitlbee), run :
-    
-    make FLIST_PURPLE_ONLY=1
-
-Then run `make install` as root to install the plugin in the system-wide plugin directory, or simply copy the `flist.so` file in `~/.purple/plugins`
-
-### Cross Compilation
-
-Prerequisites (on Debian-like systems)
-
-    apt-get install gcc-mingw-w64-i686 make
-
-Run `make prepare_cross` to fetch the dependencies you need to build a 32-bit Windows version of the plugin from Linux.
-
-Then, run
-
-    make libflist.dll
+For now, we only provide packages for stable versions.
