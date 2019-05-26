@@ -12,7 +12,7 @@ You can find the latest stable release [here](https://github.com/fcwill/fchat-pi
 
 ### Nightly
 
-You can get the latest binary build [here](http://beam.to/fchat-pidgin). Just download [flist\_win32\_latest.dll](http://voraffinity.de/zeug/flist/fchat-pidgin/flist_win32_latest.dll) from the left column and [libjson-glib-1.0.dll](http://voraffinity.de/zeug/flist/fchat-pidgin/libjson-glib-1.0.dll).
+You can get the latest binary build [here](https://voraffinity.de/zeug/pidgin/fchat-pidgin/). Just download [flist\_win32\_latest.dll](http://voraffinity.de/zeug/flist/fchat-pidgin/flist_win32_latest.dll) from the left column and [libjson-glib-1.0.dll](http://voraffinity.de/zeug/flist/fchat-pidgin/libjson-glib-1.0.dll).
 
 __Warning__: Nightly builds are highly experimental. There will be bugs which might crash Pidgin or melt your face. Use at your own risk.
 
