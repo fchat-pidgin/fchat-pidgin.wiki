@@ -55,5 +55,5 @@ Windows Registry Editor Version 5.00
 [HKEY_CLASSES_ROOT\fchat\shell\open\command]
 @="\"C:\\Program Files (x86)\\Pidgin\\pidgin.exe\" --protocolhandler=%1"
 ```
-Finally, test it by clicking on this link: http://www.f-list.net/fchat/?joinChannel=adh-9353ef5fe6b2dc7c1260
+Finally, test it by clicking on this link: http://www.f-list.net/fchat/?joinChannel=adh-9353ef5fe6b2dc7c1260  
 If you get a pop-up asking you to allow opening the link in Pidgin, confirm and enjoy.
