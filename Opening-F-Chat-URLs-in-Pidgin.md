@@ -2,6 +2,7 @@
 **Note: this documentation is Windows-specific.**
 
 Opening F-chat links in Pidgin (instead of in the native web-based F-chat application) is a little tricky.
+
 To make the browser to send the links to an external application, we need to rewrite the protocol part of the url from `http:` to something else (I chose `fchat:`).
 
 First, Install the [Redirector](https://einaregilsson.com/redirector/) add-on.
