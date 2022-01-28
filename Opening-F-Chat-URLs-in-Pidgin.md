@@ -1,4 +1,4 @@
-### Documentation: How to open F-chat links in Pidgin under Windows
+### How to open F-chat links in Pidgin under Windows
 **Note: this documentation is Windows-specific.**
 
 Opening F-chat links in Pidgin (instead of in the native web-based F-chat application) is a little tricky.
